@@ -1,7 +1,9 @@
 # Podobne rozwiązania:
 Spis podobnych rozwiązań, które posiadają jakieś aspekty docelowego projektu.
 
-## blaze [https://blaze.today/]
+
+## blaze 
+[https://blaze.today/]
 
 Wtyczka do przeglądarki, która umożliwia:
 - możliwość dzielenie się snippets (fragmenty) [w naszej aplikacji template]
@@ -12,8 +14,10 @@ Wtyczka do przeglądarki, która umożliwia:
 | ------------- |-----:|
 | Łatwe w użyciu (wtyczka do przeglądarki) | Ograniczone (Tylko proste fragmenty)|
 
+***
 
-## desktomy [https://desktomy.pl/generator-dokumentow/]
+## desktomy 
+[https://desktomy.pl/generator-dokumentow/]
 
 Aplikacja web, która umożliwia zarządzanie firmą (poczta, rezerwacje, wiadomości, rozliczenia, dokumenty). Jedną z funkcji jest dokument generator:
 
@@ -26,12 +30,14 @@ Aplikacja web, która umożliwia zarządzanie firmą (poczta, rezerwacje, wiadom
 | Automatyczne podstawianie danych klienta | - |
 | Możliwość wysłania email z wygenerowanym plikiem | - |
 
+***
 
-## aspose [https://products.aspose.app/words/pl/assembly]
+## aspose 
+[https://products.aspose.app/words/pl/assembly]
 Coś w rodzaju API pobierającego dwa pliki, template oraz dane JSON/XML. Pozwala pobrać gotowy dokument w kilkunastu formatach.
 
+***
 
-## lawlift [https://www.lawlift.com/]
+## lawlift 
+[https://www.lawlift.com/]
 Nieskończony projekt, opis wszystkich funkcjonalności: https://www.lawlift.com/features + demo https://www.lawlift.com/
-
-
