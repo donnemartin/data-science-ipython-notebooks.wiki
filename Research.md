@@ -1,4 +1,5 @@
 # Podobne rozwiązania:
+Spis podobnych rozwiązań, które posiadają jakieś aspekty docelowego projektu.
 
 ## blaze [https://blaze.today/]
 
